@@ -1,0 +1,5 @@
+entity,reject_reason,rows
+event,duplicate_delivery,81
+event,parent_trip_quarantined,4
+event,unknown_trip,25
+trip,non_positive_duration,15

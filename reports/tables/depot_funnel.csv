@@ -1,0 +1,7 @@
+depot_id,events,autonomous_mi,rate_per_1k_mi,ci_lower,ci_upper,target_per_1k_mi,status
+DEP-SEA,31,40207.1,0.771007,0.523862,1.09438,0.513874,within limits
+DEP-DAL,47,73282.7,0.641352,0.471241,0.852862,0.513874,within limits
+DEP-ATL,36,58032.3,0.620344,0.434481,0.858818,0.513874,within limits
+DEP-HOU,47,101941,0.461052,0.338763,0.613101,0.513874,within limits
+DEP-PHX,34,74893.9,0.453976,0.314391,0.634386,0.513874,within limits
+DEP-MTV,27,83656.1,0.32275,0.212694,0.469584,0.513874,below 95% limit

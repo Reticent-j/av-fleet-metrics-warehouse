@@ -1,0 +1,20 @@
+{
+  "autonomous_miles": 432012.9,
+  "trips": 65724,
+  "safety_disengagements": 222,
+  "miles_per_safety_disengagement": [
+    1946,
+    1706,
+    2230
+  ],
+  "trip_completion_rate": 0.9879,
+  "control_chart_signals": 0,
+  "quarantined_records": 125,
+  "dq_checks_passed": 8,
+  "dq_checks_total": 8,
+  "standardized_ci_covers_truth": "12/12",
+  "depots_outside_99_8": [],
+  "vehicles_flagged": [
+    "VEH-HOU-03"
+  ]
+}
